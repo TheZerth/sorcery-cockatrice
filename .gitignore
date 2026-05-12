@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+generated/
+generated-live/
+generated-sample-images/
+generated-smoke/

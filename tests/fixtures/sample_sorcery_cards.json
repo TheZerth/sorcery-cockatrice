@@ -1,0 +1,125 @@
+[
+  {
+    "name": "Cradle of Air",
+    "guardian": {
+      "rarity": "Ordinary",
+      "type": "Site",
+      "rulesText": "Cradle of Air enters tapped.\nGenesis — Draw a card.",
+      "cost": "",
+      "attack": "",
+      "defence": "",
+      "life": "10",
+      "thresholds": {"air": 0, "earth": 0, "fire": 0, "water": 0}
+    },
+    "elements": "Air",
+    "subTypes": "River",
+    "sets": [
+      {
+        "name": "Alpha",
+        "releasedAt": "2023-10-01",
+        "metadata": {
+          "rarity": "Ordinary",
+          "type": "Site",
+          "rulesText": "Cradle of Air enters tapped.\nGenesis — Draw a card.",
+          "cost": "",
+          "attack": "",
+          "defence": "",
+          "life": "10",
+          "thresholds": {"air": 0, "earth": 0, "fire": 0, "water": 0}
+        },
+        "variants": [
+          {
+            "slug": "alp-cradle_of_air-b-s",
+            "finish": "Standard",
+            "product": "Booster",
+            "artist": "A. Artist",
+            "flavorText": "The river remembers.",
+            "typeText": "Site — River"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apprentice Wizard",
+    "guardian": {
+      "rarity": "Exceptional",
+      "type": "Minion",
+      "rulesText": "Spellcaster",
+      "cost": "2",
+      "attack": "1",
+      "defence": "2",
+      "life": "",
+      "thresholds": {"air": 1, "earth": 0, "fire": 0, "water": 0}
+    },
+    "elements": "Air",
+    "subTypes": "Mage Human",
+    "sets": [
+      {
+        "name": "Alpha",
+        "releasedAt": "2023-10-01",
+        "metadata": {
+          "rarity": "Exceptional",
+          "type": "Minion",
+          "rulesText": "Spellcaster",
+          "cost": "2",
+          "attack": "1",
+          "defence": "2",
+          "life": "",
+          "thresholds": {"air": 1, "earth": 0, "fire": 0, "water": 0}
+        },
+        "variants": [
+          {
+            "slug": "alp-apprentice_wizard-b-s",
+            "finish": "Standard",
+            "product": "Booster",
+            "artist": "B. Artist",
+            "flavorText": "Every master starts somewhere.",
+            "typeText": "Minion — Mage Human"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lightning Bolt",
+    "guardian": {
+      "rarity": "Ordinary",
+      "type": "Magic",
+      "rulesText": "Deal 3 damage to target unit.",
+      "cost": "1",
+      "attack": "",
+      "defence": "",
+      "life": "",
+      "thresholds": {"air": 0, "earth": 0, "fire": 1, "water": 0}
+    },
+    "elements": "Fire",
+    "subTypes": "Spell",
+    "sets": [
+      {
+        "name": "Beta",
+        "releasedAt": "2024-01-01",
+        "metadata": {
+          "rarity": "Ordinary",
+          "type": "Magic",
+          "rulesText": "Deal 3 damage to target unit.",
+          "cost": "1",
+          "attack": "",
+          "defence": "",
+          "life": "",
+          "thresholds": {"air": 0, "earth": 0, "fire": 1, "water": 0}
+        },
+        "variants": [
+          {
+            "slug": "bet-lightning_bolt-b-s",
+            "finish": "Standard",
+            "product": "Booster",
+            "artist": "C. Artist",
+            "flavorText": "Swift and final.",
+            "typeText": "Magic — Spell"
+          }
+        ]
+      }
+    ]
+  }
+]
